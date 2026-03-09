@@ -1,19 +1,32 @@
-// NOTE: We try to keep ErrorCode naming consistent with AWS exceptions,
-// such as:
-// CodeMismatchException
-// NotAuthorizedException
-// UsernameExistsException
+// NOTE: We try to keep ErrorCode naming consistent with AWS exceptions.
 export type ErrorCode =
   | 'unknown'
   | 'forbidden'
   | 'unauthorized'
   | 'notFound'
   | 'notImplemented'
+  // @aws-sdk/client-cognito-identity-provider: UsernameExistsException
   | 'usernameExists'
-  | 'codeMismatch'
-  | 'notAuthorized'
+  // @aws-sdk/client-cognito-identity-provider: UserNotConfirmedException
   | 'userNotConfirmed'
-  | 'userNotFound';
+  // @aws-sdk/client-cognito-identity-provider: UserNotFoundException
+  | 'userNotFound'
+  // @aws-sdk/client-cognito-identity-provider: NotAuthorizedException
+  | 'notAuthorized'
+  // @aws-sdk/client-cognito-identity-provider: InvalidPasswordException
+  | 'invalidPassword'
+  // @aws-sdk/client-cognito-identity-provider: PasswordResetRequiredException
+  | 'passwordResetRequired'
+  // @aws-sdk/client-cognito-identity-provider: LimitExceededException
+  | 'limitExceeded'
+  // @aws-sdk/client-cognito-identity-provider: CodeMismatchException
+  | 'codeMismatch'
+  // @aws-sdk/client-cognito-identity-provider: ExpiredCodeException
+  | 'expiredCode'
+  // @aws-sdk/client-cognito-identity-provider: CodeDeliveryFailureException
+  | 'codeDeliveryFailure'
+  // @aws-sdk/client-cognito-identity-provider: InvalidParameterException
+  | 'tooManyRequests';
 
 // Action response
 export interface ActionSuccess<SuccessDataT = undefined> {
