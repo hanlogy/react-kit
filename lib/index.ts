@@ -1,6 +1,7 @@
 // Action
 export type {
   ErrorCode,
+  BaseErrorCode,
   ActionFailure,
   ActionResponse,
   ActionSuccess,
