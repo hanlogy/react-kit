@@ -1,7 +1,7 @@
 {
   "name": "@hanlogy/react-kit",
   "private": false,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "module",
   "author": "hanlogy.com",
   "sideEffects": false,

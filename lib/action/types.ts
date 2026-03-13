@@ -1,5 +1,5 @@
 // NOTE: We try to keep ErrorCode naming consistent with AWS exceptions.
-export type ErrorCode =
+export type BaseErrorCode =
   | 'unknown'
   | 'forbidden'
   | 'unauthorized'
@@ -27,6 +27,8 @@ export type ErrorCode =
   | 'codeDeliveryFailure'
   // @aws-sdk/client-cognito-identity-provider: InvalidParameterException
   | 'tooManyRequests';
+
+export type ErrorCode = BaseErrorCode | (string & {});
 
 // Action response
 export interface ActionSuccess<SuccessDataT = undefined> {
